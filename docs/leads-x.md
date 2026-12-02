@@ -2,6 +2,66 @@
 
 Searched daily. Work newest first; anything older than about a week is "later" (Taimur, 2026-10-17). Nothing is sent by Claude: drafts only. Outreach rule: lead with a reel and its numbers, then taimur.framer.website.
 
+## Scan 2 Dec (posts 25 Nov to 2 Dec, animation only, newest first)
+
+| Posted | Who | What | Link |
+|---|---|---|---|
+| 29 Nov | "KILLERS ONLY" ecom brand (same post by @Clarmindbrand 29 Nov, @Ahmadshoai9682 29 Nov, @Aymenzayani_ 28 Nov) | 7 figure ecom brand, high volume AI ads: Pixar style, cinematic, singing, transparent skeleton, UGC, VSLs; Google Form | https://x.com/Clarmindbrand/status/2126873288018395490 |
+| 25 Nov | @Jurgissven (Jurgis Šventickas, DTC brand on Meta, TikTok, AppLovin) | Freelance AI ad creators: script to final; musical, drama, Pixar/3D, cinematic; paid test batch then up to $5k/mo; DM 2 to 3 best ads + rate | https://x.com/Jurgissven/status/2125458686877311308 |
+
+Restricted: @Inessa_kh again 2 Dec (Pixar + claymation, Philippines, LatAm and Europe only) https://x.com/Inessa_kh/status/2128071041637315006
+Not jobs: @lorenzo_pravata and @Bogzabs96 (guides), @formaryrose and @kd_cuts (editors offering services).
+
+### Drafts for the 2 Dec scan (Taimur's voice; Taimur sends, Claude never does)
+
+**@Jurgissven, 25 Nov.** DTC brand, product not named in the post or bio. Asks for 2 to 3 best ads and the rate, so the rate goes in.
+Post: https://x.com/Jurgissven/status/2125458686877311308
+DM:
+> Hey Jurgis, saw your post. Pixar style and drama ads are what I make every day
+>
+> The last campaign I worked on was for a marathon running app. 380 reels in 7 weeks with 2.5M organic views
+>
+> This one did 312K views
+> instagram.com/reel/Deu6LaByK8P
+>
+> This stepdad story did 171K
+> instagram.com/lenalaeuft_/reel/DeQPcZdsZaC
+>
+> Claymation and the rest of my work are here taimur.framer.website
+>
+> My rate is $50 per video up to 60s. That covers research script and production and generation runs on your Higgsfield credits
+>
+> Haven't made a musical ad yet so happy to do one in the paid test
+
+**"KILLERS ONLY" ecom brand, 28 to 29 Nov.** Google Form. Brand not named. Mostly UGC, VSL and singing formats; Pixar, cinematic and AI drama fit. "Transparent anatomy/skeleton" ads usually mean health products: check the brand before signing anything.
+Post: https://x.com/Clarmindbrand/status/2126873288018395490
+Form: https://docs.google.com/forms/d/e/1FAIpQLScAIryDglEpjXEDadShQvHxkwbZR4TcPa0AevXNriND5z91Ig/viewform
+Answers (Taimur fills and submits):
+- Full name: Taimur Ali
+- WhatsApp: Taimur
+- Portfolio: taimur.framer.website
+- Country and time zone: Taimur (Pakistan, UTC+5?)
+- Years of AI video ad editing: Taimur (under 1 year? CheerMyRun started Oct 2026; Ketro and JTX before)
+- Tools in the past 30 days: Higgsfield, ElevenLabs, Other: Seedance 2.5 and 2.5 Flash, Kling 4, Nano Banana Pro, Claude
+- How often: Daily
+- Formats: Pixar style animation, cinematic ads, AI drama, Other: claymation and Zack D. Films style shorts
+- Top 10 links:
+  instagram.com/reel/Deu6LaByK8P (Pixar style drama, 312K organic)
+  instagram.com/lenalaeuft_/reel/DeQPcZdsZaC (stepdad story, 171K organic)
+  instagram.com/fitwithmariana_/reel/DeQRGIIoodw (same story Brazil, 15.7K)
+  instagram.com/fitwithgiulia_/reel/DeQRWR_KYMy (same story Italy, 14.1K)
+  instagram.com/reel/DeAX99xM4wA (Zack D. Films style for a pain relief cream, 18.2K)
+  taimur.framer.website (claymation ad for a funding brand and micro drama ads for a phone number brand)
+  Add: US and German Gender Reveal reels (111K and 82K) from Instagram
+- English: Taimur
+- Weekly capacity: Up to 10 finished videos a day so 50+ a week
+- Start: Immediately
+- Monthly pay expectation: Taimur
+- Brands worked with: CheerMyRun, Ketro, JTX, Lucky Growth, NYMobile
+- Exclusive full time: Taimur (prefers contract; full time only if the offer is really good)
+- Anything else:
+> All my numbers so far are organic with no ad spend. I just launched my first paid ads for a client so happy to share results when they come in
+
 ## Scan 27 Nov (posts 20 to 27 Nov, animation only, newest first; no drafts yet)
 
 | Posted | Who | What | Link |
