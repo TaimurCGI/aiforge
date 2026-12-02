@@ -97,7 +97,7 @@ The application is a form, not a DM. Answers for each field (Taimur fills and su
 - What kind of AI content do you make, and how?*
 > Story driven animation ads are my sweet spot. Mostly Pixar style 3D drama and claymation and I write every script myself
 >
-> I research the product and the buyer first then write the script and the hook. Then I make character and product sheets in Nano Banana Pro and a first frame for every shot so the characters and product stay the same across the whole ad. Shots go through Seedance 2.5 in Higgsfield and I edit with ElevenLabs voices and sound and captions
+> I research the product and the buyer first then write the script and the hook with Claude. Then I make character and product sheets and one empty set per location in Nano Banana Pro and one first frame per scene so the characters and product stay the same across the whole ad. Each scene becomes a clip in Seedance 2.5 on Higgsfield with the cuts written into the prompt and the characters speaking in the clip. Then I edit with music from ElevenLabs and captions
 >
 > I can ship up to 10 finished ads a day. For a marathon running app I made 380 reels in 7 weeks with 2.5M organic views
 - Past work, 2 to 5 links, one per line*:
