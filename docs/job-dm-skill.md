@@ -56,6 +56,7 @@ Rules:
 - No "actually", no "isn't X it's Y", no AI or corporate phrases (leverage, seamless, game changer, passionate about), no padding or promotional language.
 - Full sentences joined with and/so/but, not choppy fragments. Plain and calm. Light emoji only if the post is playful.
 - **Organic, never ads:** his CheerMyRun and Ketro work had no ad spend. If they ask for ads that spent, say plainly the numbers are organic.
+- **Paid ads exception:** the NYMobile animated ads ran on Meta with real results. For posts about paid ads add one line from "Claims to use" in `docs/nymobile.md` (call the client "a phone number brand"). 2.5M organic stays in every DM.
 - **Price stays out.** Quote $50 per video (up to 60s) only when a lead asks, and longer videos cost more (ask Taimur for that rate). The 50% deposit for using his Higgsfield also only comes up when they ask.
 - Follow the post's instructions: a keyword to comment ("EDIT"), a form instead of a DM, a deadline.
 - Every lead gets its own message; never paste the same text to two leads. If two posts are word for word the same, say they're likely one brand and suggest sending only one.

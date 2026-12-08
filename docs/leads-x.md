@@ -2,6 +2,78 @@
 
 Searched daily. Work newest first; anything older than about a week is "later" (Taimur, 2026-10-17). Nothing is sent by Claude: drafts only. Outreach rule: lead with a reel and its numbers, then taimur.framer.website.
 
+## Scan 9 Dec (posts 2 to 9 Dec, animation only, newest first)
+
+Read in full: Jurgis, Georgie, Gera. X then showed a "Verify you are human" check, so the rest are from search previews only. Open them before drafting.
+
+| Posted | Who | What | Status | Link |
+|---|---|---|---|---|
+| 8 Dec | @EcomKidoo | Friend's brand at $30K/day: Pixar style and 3D animated ads, weekly volume, $3K+; apply link in post | open first, best fit | https://x.com/EcomKidoo/status/2130129680988553726 |
+| 7 Dec | @wwwgeorgie8 | Claymation, Pixar, stickman, "wox" style; DM or comment portfolio | drafted | https://x.com/wwwgeorgie8/status/2129981691464978719 |
+| 7 Dec | @creativeroom___ | AI drama ads, Pixar and 3D style, DR video ads | open | https://x.com/creativeroom___/status/2129971864667664806 |
+| 7 Dec | Waverlo (via @videoeditjobs) | AI drama / Pixar DTC editor; listed in Philippines | open, check region | https://x.com/videoeditjobs/status/2129952121336299645 |
+| 6 Dec | @geraferrero | Supplement brand spending close to $3M/mo: mini movies and Pixar style Suno ads; wants proof of both | drafted | https://x.com/geraferrero/status/2129706219178709403 |
+| 5 Dec | @jayordinals | Pixar, claymation and AI ads at scale; same wording as @Inessa_kh's region locked post | open, check region | https://x.com/jayordinals/status/2129264731907383303 |
+| 4 Dec | @ufuoma_raymond | Video editor / AI animator; needs DTC supplement ads experience | open | https://x.com/ufuoma_raymond/status/2128841155697672546 |
+| 4 Dec | @KrstnnJrc | Men's health brand: Pixar style ads, skits, VSLs, full time | open, check the product | https://x.com/KrstnnJrc/status/2128784069379194952 |
+| 4 Dec | @marcodamiani02 | 7 to 8 figure supplement brand: Pixar style, AI UGC, singing ads; prefers WhatsApp | open | https://x.com/marcodamiani02/status/2128739323134505086 |
+| 2 Dec | @VanessaCarrara3 | Skincare brand, "KILLERS ONLY" again: drama, Pixar, cinematic, singing | open | https://x.com/VanessaCarrara3/status/2128029785062625634 |
+
+Region locked (Philippines, LatAm, Europe): @EkaterineKK, @mariamrecruiter, @Inessa_kh, the role shared by @heymavn. Skipped: @Zion04920 4 Dec (AI UGC first, no animation in the preview).
+
+### Drafts for the 9 Dec scan (Taimur sends, Claude never does)
+
+**@wwwgeorgie8, 7 Dec.** Brand not named; profile not checked.
+Post: https://x.com/wwwgeorgie8/status/2129981691464978719
+Comment:
+> Claymation and Pixar style are what I make every day. My last campaign got 2.5M organic views taimur.framer.website
+DM:
+> Hey, saw your post. Claymation and Pixar style videos are what I make every day
+>
+> The last campaign I worked on was for a marathon running app. 380 reels in 7 weeks with 2.5M organic views
+>
+> This one did 312K views
+> instagram.com/reel/Deu6LaByK8P
+>
+> I also made a claymation ad for a business funding brand. That one and the rest of my work are here taimur.framer.website
+>
+> What's the brand? Happy to make one for free so you can see it first
+
+**@geraferrero, 6 Dec.** Supplement brand, not named. Asks for proof of mini movies and Suno ads; Taimur has no Suno ad yet, so it says so.
+Post: https://x.com/geraferrero/status/2129706219178709403
+Comment:
+> Pixar style mini movies are what I make every day. 2.5M organic views on my last campaign. Sent you a DM
+DM:
+> Hey Gera, saw your post. Pixar style mini movies are what I make every day
+>
+> The last campaign I worked on was for a marathon running app. 380 reels in 7 weeks with 2.5M organic views
+>
+> This one did 312K views
+> instagram.com/reel/Deu6LaByK8P
+>
+> For ecom I made animated videos for a pain relief cream brand. And my holiday ad for a phone number brand brought 32 leads at $5.69 each in a week on Meta. More of my work is here taimur.framer.website
+>
+> Being honest I haven't made a Suno ad yet so happy to make one for your supplement for free so you can see it first
+
+**@Jurgissven, 25 Nov (replaces the 2 Dec draft).** DTC brand; the same day Jurgis also hired UGC creators "Women 40+ in Fitness", so likely a fitness product. Asks for 2 to 3 best ads and the rate, so three links and the rate go in.
+Post: https://x.com/Jurgissven/status/2125458686877311308
+Comment:
+> Pixar style and drama ads are what I make every day from script to final edit. Sent you my best ones with the results
+DM:
+> Hey Jurgis, saw your post. Pixar style and drama ads are what I make every day from script to final edit
+>
+> This holiday ad for a phone number brand brought 32 leads at $5.69 each in a week on Meta
+> https://drive.google.com/file/d/1ccScDuiaYWnJBSGdU7G06bPdMae56juE/view
+>
+> This one got a 47% hook rate and a 3.85% click rate
+> https://drive.google.com/file/d/1JNfL_5hb6EKmYPCkafuA6gVOl1I6GhgA/view
+>
+> I also made 380 reels in 7 weeks for a marathon running app. They got 2.5M organic views and the top one did 312K. You can watch them here taimur.framer.website
+>
+> My rate is $50 per video up to 60s. That covers research and script and production and it runs on your Higgsfield credits
+>
+> I haven't made a musical ad yet so happy to do one in the paid test batch
+
 ## Scan 2 Dec (posts 25 Nov to 2 Dec, animation only, newest first)
 
 | Posted | Who | What | Link |
