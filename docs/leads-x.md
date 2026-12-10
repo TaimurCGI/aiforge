@@ -2,6 +2,49 @@
 
 Searched daily. Work newest first; anything older than about a week is "later" (Taimur, 2026-10-17). Nothing is sent by Claude: drafts only. Outreach rule: lead with a reel and its numbers, then taimur.framer.website.
 
+## 10 Dec: inbound DM
+
+**Tatsuki Thomas, Cold Angles (London DR ad agency), DM on X, 10 Dec**: full-time AI animation video editor (Pixar craft, drama ads, Suno songs) for ecom brands spending $50K+/day. $1,200/mo base + performance bonus. Full-time means 9 to 5 UK time, six days a week, after a part-time paid probation. Your call on the hours and pay.
+Apply: https://coldangles.com/editor-application/ (10 questions; the form sends your details to them once you pass the contact step, before you press Submit)
+
+DM reply:
+> Hey Tatsuki, yeah I have capacity. Pixar style story ads and drama ads are what I make every day
+>
+> My holiday ad for a phone number brand brought 32 leads at $5.69 each in one week on Meta and my Black Friday one hit a 47% hook rate
+>
+> Before that I made 380 reels in 7 weeks for a marathon running app with 2.5M organic views
+>
+> All my ads with the results are here taimur.framer.website/ads
+>
+> Haven't done a Suno song ad yet so happy to make one in the trial. Filling out the application now
+
+Form answers:
+1. Where did you find this: X
+2. Contact: Taimur Ali + your email (Taimur)
+3. Based: city and time zone (Taimur)
+4. Socials: x.com/taimurcgi, taimur.framer.website
+5. Full-time 9 to 5 UK, six days: Taimur's call
+6. AI video experience: 5
+7. Models: Kling, Seedance, Nanobanana; Veo 3 only if you used Veo 3; Other: Higgsfield, ElevenLabs
+8. Best 5 ecom ad creatives (all open without sign-in, checked 10 Dec):
+> Paid Meta ads I made for a phone number brand in Pixar style
+> 1. Holiday ad: 32 leads at $5.69 each in one week https://drive.google.com/file/d/1ccScDuiaYWnJBSGdU7G06bPdMae56juE/view
+> 2. Black Friday ad: 47% hook rate and 3.85% link click rate https://drive.google.com/file/d/1JNfL_5hb6EKmYPCkafuA6gVOl1I6GhgA/view
+> 3. Holiday story ad https://drive.google.com/file/d/1O69Y3M8WbmPUun1Ei4eE28HpysCAO9Uf/view
+> 4. Office drama ad https://drive.google.com/file/d/1fXJryvoHR97wzC3aBOUTuFJC8IrYyYmo/view
+> 5. Pain relief cream reel in Zack D. Films style. Organic with 18.2K views instagram.com/reel/DeAX99xM4wA
+>
+> All of them on one page taimur.framer.website/ads
+9. What makes you a killer:
+> I was a 3D animator for 7 years before AI so I catch bad timing and off model faces before anything ships
+>
+> I research the product and build the script and the hook myself. Then I make character sheets and a start frame for every scene so the faces stay the same in every shot
+>
+> My holiday ad for a phone number brand brought 32 leads at $5.69 each in one week on Meta. My Black Friday ad hit a 47% hook rate
+>
+> Before that I made 380 animated reels in 7 weeks for a marathon app and they got 2.5M organic views with zero ad spend. I can make up to 10 finished videos a day
+10. Loom (optional): record one on the Black Friday ad (hook, why the cuts land where they do)
+
 ## Scan 9 Dec (posts 2 to 9 Dec, animation only, newest first)
 
 Read in full: Jurgis, Georgie, Gera. X then showed a "Verify you are human" check, so the rest are from search previews only. Open them before drafting.
