@@ -30,7 +30,7 @@ Form answers:
 > Paid Meta ads I made for a phone number brand in Pixar style
 > 1. Holiday ad: 32 leads at $5.69 each in one week https://drive.google.com/file/d/1ccScDuiaYWnJBSGdU7G06bPdMae56juE/view
 > 2. Black Friday ad: 47% hook rate and 3.85% link click rate https://drive.google.com/file/d/1JNfL_5hb6EKmYPCkafuA6gVOl1I6GhgA/view
-> 3. Holiday story ad [link from your own Drive: upload Only Eleven to taimurai969 and paste it here]
+> 3. Black Friday ad: Cut Off https://drive.google.com/file/d/1GQN5LYhH4PwbyTo7IWX4fNNc1E2EWmB4/view
 > 4. Office drama ad https://drive.google.com/file/d/1fXJryvoHR97wzC3aBOUTuFJC8IrYyYmo/view
 > 5. Pain relief cream reel in Zack D. Films style. Organic with 18.2K views instagram.com/reel/DeAX99xM4wA
 >
