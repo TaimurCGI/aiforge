@@ -12,7 +12,7 @@ DM reply:
 >
 > My holiday ad for a phone number brand brought 32 leads at $5.69 each in one week on Meta and my Black Friday one hit a 47% hook rate
 >
-> Before that I made 380 reels in 7 weeks for a marathon running app with 2.5M organic views
+> Before that I made 384 reels in 7 weeks for a marathon running app with 2.5M organic views
 >
 > All my ads with the results are here taimur.framer.website/ads
 >
@@ -42,7 +42,7 @@ Form answers:
 >
 > My holiday ad for a phone number brand brought 32 leads at $5.69 each in one week on Meta. My Black Friday ad hit a 47% hook rate
 >
-> Before that I made 380 animated reels in 7 weeks for a marathon app and they got 2.5M organic views with zero ad spend. I can make up to 10 finished videos a day
+> Before that I made 384 animated reels in 7 weeks for a marathon app and they got 2.5M organic views with zero ad spend. I can make up to 10 finished videos a day
 10. Loom (optional): record one on the Black Friday ad (hook, why the cuts land where they do)
 
 ## Scan 9 Dec (posts 2 to 9 Dec, animation only, newest first)
