@@ -19,9 +19,9 @@ Form answers:
 8. Specialise in: Animation ads (clay / Pixar-style), Micro-drama / story ads, Iterating winning ads
 9. Tools daily: Seedance, Higgsfield, Flux / Nano Banana, ChatGPT / Claude (add Kling or CapCut only if you use them daily)
 10. What kind of AI content do you make, and how:
-> Pixar style and clay animated story ads and micro dramas that open on conflict in the first second and hold to the CTA
+> Pixar style and clay animated story ads and micro dramas for both organic and paid ads
 >
-> From a brief I research the product and who it's for and write the hook and script. Then I set up character sheets and environments and build a storyboard. Once I can see it I make the first frames and QC them. Claude writes the prompts and an agentic reviewer I made checks them for problems before any generation credits get spent. Then I generate in Seedance 2.5 on Higgsfield and Claude cuts it with the music bed and SFX. Every take gets a transcript check against the script
+> From a brief I research the product and who it's for and write the hook and script. Then I set up character sheets and environments and build a storyboard. Once I can see it I make the first frames and QC them. Claude writes the prompts and an agentic reviewer I made checks them for problems before any generation credits get spent. Then I generate in Seedance 2.5 on Higgsfield and I cut and edit it with Claude with the captions, music bed and SFX. Every take gets a transcript check against the script
 >
 > I can ship up to 10 finished ads a day
 11. Past work (one per line):
