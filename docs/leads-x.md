@@ -2,6 +2,38 @@
 
 Searched daily. Work newest first; anything older than about a week is "later" (Taimur, 2026-10-17). Nothing is sent by Claude: drafts only. Outreach rule: lead with a reel and its numbers, then taimur.framer.website.
 
+## 11 Dec: Elavate (job page)
+
+**Elavate (UK collagen brand), D2C Video Editor, 11 Dec**: 2 to 3 Meta ads a day from strategist briefs. VSLs, AI voiceover ads and clay and Pixar style animation ads. Remote, part time or full time. Wants DR ads that spent. Good fit for the animation and micro drama side.
+Post: https://elavate.teamtailor.com/jobs/8778155-d2c-video-editor
+Apply: form on the same page (no DM)
+
+Form answers:
+1. Based and timezone: Taimur
+2. Part time or full time dedicated: Part-time (contract only)
+3. Desired monthly rate: Taimur
+4. Years making video ads: Taimur (paid ads started Nov 2026, so "Less than 1 year" is the honest pick)
+5. Start: Immediately
+6. Portfolio: taimur.framer.website/ads
+7. Socials: x.com/taimurcgi
+8. Specialise in: Animation ads (clay / Pixar-style), Micro-drama / story ads, Iterating winning ads
+9. Tools daily: Seedance, Higgsfield, Flux / Nano Banana, ChatGPT / Claude (add Kling or CapCut only if you use them daily)
+10. What kind of AI content do you make, and how:
+> Pixar style and clay animated story ads and micro dramas that open on conflict in the first second and hold to the CTA
+>
+> From a brief I research the product and who it's for and write the hook and script. Then I set up character sheets and environments and build a storyboard. Once I can see it I make the first frames and QC them. Claude writes the prompts and an agentic reviewer I made checks them for problems before any generation credits get spent. Then I generate in Seedance 2.5 on Higgsfield and Claude cuts it with the music bed and SFX. Every take gets a transcript check against the script
+>
+> I can ship up to 10 finished ads a day
+11. Past work (one per line):
+> Holiday ad for a phone number brand. Ran on Meta. 32 leads at $5.69 each in one week https://drive.google.com/file/d/1ccScDuiaYWnJBSGdU7G06bPdMae56juE/view
+> Black Friday ad for the same brand. Ran on Meta. 47% watched past 3 seconds and 3.85% link CTR https://drive.google.com/file/d/1JNfL_5hb6EKmYPCkafuA6gVOl1I6GhgA/view
+> Pixar style story reel for a marathon running app. 346K organic views instagram.com/reel/Deu6LaByK8P
+> Zack D. Films style reel for a pain relief cream. 18.2K organic views instagram.com/reel/DeAX99xM4wA
+> All of them with results taimur.framer.website/ads
+12. Why you, in 2 to 3 sentences:
+> Animation ads at a daily output is what I already do. My holiday ad for a phone number brand got 32 leads at $5.69 each in a week on Meta and my organic reels for a running app got 2.5M views in 7 weeks. I research the customer before I script anything and iterate on what the data says
+13. First and last name, email (taimurali969@gmail.com), phone, CV, consent box: Taimur
+
 ## 10 Dec: inbound DM
 
 **Tatsuki Thomas, Cold Angles (London DR ad agency), DM on X, 10 Dec**: full-time AI animation video editor (Pixar craft, drama ads, Suno songs) for ecom brands spending $50K+/day. $1,200/mo base + performance bonus. Full-time means 9 to 5 UK time, six days a week, after a part-time paid probation. Your call on the hours and pay.
@@ -36,13 +68,11 @@ Form answers:
 >
 > All of them on one page taimur.framer.website/ads
 9. What makes you a killer:
-> I was a 3D animator for 7 years before AI so I catch bad timing and off model faces before anything ships
+> I research the product, who it's for and what the client needs before I write anything. Then I write the hook and script, animate it and analyze the data after to iterate and double down on what's working
 >
-> I research the product and build the script and the hook myself. Then I make character sheets and a start frame for every scene so the faces stay the same in every shot
+> A holiday ad I made for a phone number brand got 32 leads at $5.69 each in one week. For the same brand my Black Friday ad hit a 47% hook rate. My organic reels for a marathon app got 2.5M views in 7 weeks
 >
-> My holiday ad for a phone number brand brought 32 leads at $5.69 each in one week on Meta. My Black Friday ad hit a 47% hook rate
->
-> Before that I made 384 animated reels in 7 weeks for a marathon app and they got 2.5M organic views with zero ad spend. I can make up to 10 finished videos a day
+> I'm not available full time. However I can deliver up to 10 finished ads a day on a contract or freelance basis, on time and at this quality
 10. Loom (optional): record one on the Black Friday ad (hook, why the cuts land where they do)
 
 ## Scan 9 Dec (posts 2 to 9 Dec, animation only, newest first)
