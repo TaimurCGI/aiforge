@@ -1,0 +1,17 @@
+{
+  "client": "<client name>",
+  "max_prompt_chars": 2000,
+  "require_match_start_frame": true,
+  "require_background": true,
+  "require_speaks_immediately": true,
+  "required": [
+    {"name": "language lock", "regex": "(?i)\\b[a-z]+ (english )?only\\b", "message": "add the language lock, e.g. 'German only, standard German accent; never English'", "severity": "fail"},
+    {"name": "no music", "regex": "(?i)no music", "message": "add 'No music' so the edit's bed is the only music", "severity": "fail"},
+    {"name": "lines spoken as written", "regex": "(?i)only the quoted lines", "message": "add 'Only the quoted lines are spoken, word for word'", "severity": "fail"}
+  ],
+  "banned": [
+    {"name": "translate request", "regex": "(?i)\\btranslat(e|ed|ion)\\b", "message": "lines are written natively per market; never ask the model to translate", "severity": "fail"},
+    {"name": "offer in a clip", "regex": "(?i)\\b(\\d+% off|discount|promo code|free trial)\\b", "message": "no offer or sales line inside the story", "severity": "fail"}
+  ],
+  "conditional": []
+}

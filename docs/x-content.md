@@ -3,6 +3,7 @@
 Research run 2026-10-17 in the built-in browser (signed in to X), X search Top tab, posts since 17 Sep 2026, filtered by minimum likes. Read only: nothing was posted, liked, followed or sent. Taimur posts everything himself.
 
 Numbers Claude may use in posts (all from docs/cheermyrun.md or Taimur):
+- Newest (27 Nov, docs/cheermyrun.md): **380 reels, 2.5M organic views in 7 weeks**; four reels past 100K; top reel AU proposal 312K views, 21,074 likes, 6.8% like rate. These replace the 600K / 70 reels / Berlin 142K lines below for headline use. Don't put the 6.64% campaign like rate (28 Oct scan) in the same sentence as 2.5M.
 - 70 reels for CheerMyRun in one week, 10 markets, 7 languages (Taimur)
 - 600K+ organic views on Instagram, no ad spend: 601,151 across 110 of Taimur's reels on 10 accounts (re-count 21 Oct; Taimur confirmed 100% organic and that all reels are his). Earlier totals (220K+, 350K+, 450K+) are out of date; don't use them.
 - Top reel: "Papa" at km 32, Berlin, @lenalaeuft_, 142K views (21 Oct), 8,576 likes on 19 Oct, so "8.5K+ likes". Next: German stepdad remake 67.5K, a new US reel 31.6K, Brazil grandpa news 31.1K, French stepdad 25.4K (21 Oct).
@@ -517,3 +518,240 @@ What they share:
 4. One specific reason it worked (the "trick"), which is what gets saves.
 5. A business result beyond views when they have one (sales, MRR). Taimur has none yet: don't invent.
 6. Posts with a comment keyword CTA get far more replies (1,080 on shalevhvs).
+
+## X Article modelled on the caesar Zelva breakdown (9 Dec 2026)
+
+Reference: caesar (@caesarscales), X Article "How To Make Viral Story Animations Like Zelva Studio With Claude (Free Kit Inside)". Read 9 Dec, 11 hours after posting: 73,586 views, 156 likes, 437 bookmarks, 31 reposts, 11 replies. https://x.com/caesarscales/article/2130447106364276810
+
+Why it works:
+- Bookmarks are 2.8x likes. People save it to use later, so the format is a reference doc, not a post.
+- Line one names a subject and checkable numbers (18 shorts, 12.7M views, 3.2M top video).
+- A study with odd exact counts (32,000 frames, 586 camera moves, 98.6% of the time moving). Exact counts read as real work.
+- A numbered 10 step pipeline with the tool for each step.
+- A "3 tries that failed, then what worked" chapter. This is the part people save.
+- An honest "what this won't do" chapter, which makes the rest believable.
+- A free kit with no email, and a follow as the only ask. DMs open for work at the end.
+
+Taimur's version is stronger on one point: he made the results himself, so it is "how I made these" instead of "how to copy a studio". Weaker on two: no measured study and no recorded failures yet. Slots below are marked. Don't post with a slot still open.
+
+X Articles need a Premium account. If the account can't post Articles, post the same text as a thread.
+
+### Article draft
+
+**Superseded 9 Dec by docs/x-article.md (draft 2).** This version has claims the record contradicts: first frame per shot, "I write every script", the tools, translation, "founder". Kept for history only.
+
+Title: How I made 380 AI animated reels that got 2.5M organic views in 7 weeks
+
+Cover: a frame from the 312K reel (AU proposal, @chloerunsdaily, instagram.com/reel/Deu6LaByK8P).
+
+> A marathon running app needed story reels for Instagram
+> Over 7 weeks I made 380 of them in 10 markets and 7 languages
+> They did 2.5M views with zero ad spend
+>
+> The best one did 312K views and 21K likes
+>
+> [clip: the 312K reel]
+>
+> Four of them passed 100K. This is every step I use so you can make your own
+>
+> I. The numbers
+> II. The pipeline
+> III. What failed
+> IV. Same story in 7 markets
+> V. What this won't do for you
+>
+> **I. The numbers**
+>
+> -> 380 reels in 7 weeks
+> -> 2.5M organic views on Instagram
+> -> top reel 312K views and 21,074 likes (a 6.8% like rate)
+> -> four reels past 100K
+> -> 10 markets and 7 languages
+>
+> [STUDY SLOT: measured numbers from the reels in Drive Portfolio/CheerMyRun, such as average shot length, cuts per reel, words per minute, caption size and position. Fill only after the measurement runs.]
+>
+> **II. The pipeline**
+>
+> 1. Research
+> Every reel starts with research before I write a word
+>
+> 2. Script
+> I write every script myself. If the first line doesn't make you feel something nobody hears the rest
+>
+> 3. Character sheets
+> Every character gets a sheet before any shot is made [ADD: what goes on your sheet]
+>
+> 4. A first frame for every shot
+> I make a first frame for every single shot from the sheets instead of one first frame for the whole video. That's what keeps the faces and clothes the same from shot to shot [CONFIRM]
+>
+> 5. Generate the shots
+> [TOOLS: confirm current models. October notes say Higgsfield with Seedance 2.5 and Nano Banana Pro and Kling or Veo when needed]
+>
+> 6. Voice and edit
+> Voice in ElevenLabs. The edit with sound and captions runs through Claude and I only open Premiere or After Effects when a reel needs it
+> Then I watch every reel like an animator. 7 years in Blender and bad timing still hurts my eyes 🙃
+>
+> 7. Market versions last
+> Once a story works I make the other markets. Claude translates and a multi agent reviewer I made checks every language before it goes out
+>
+> **III. What failed**
+>
+> [SLOT: 2 or 3 real things that failed before this method worked and what you changed. This is the chapter people save. Don't post without it, or cut the chapter.]
+>
+> **IV. Same story in 7 markets**
+>
+> I posted the same story in 7 markets on the same day. 9 days later
+> -> Germany 130K
+> -> Brazil 16K
+> -> Italy 14.2K
+> -> France 7.9K
+> -> Colombia 4.5K
+> -> Spain 2.9K
+> -> Japan 488
+>
+> Germany got 266x more views than Japan with the same story
+> If I had only posted it in Japan I would have thought the story was dead
+>
+> **V. What this won't do for you**
+>
+> These were organic reels for a client so I don't have sales or sign up numbers to show you. Only views and likes and what the founder said in his review
+> "We have a winner format, definitely."
+> Iñigo Vazquez (founder of CheerMyRun)
+>
+> A pipeline can't save a weak story. Good visuals on a bad story is still a bad reel
+>
+> And AI still slips sometimes [CONFIRM an example, like a face or a hand changing between shots]
+>
+> [CLOSE, pick one]
+> A) Free kit: only if you decide to make one (rulebook, prompts, sheets). "No email needed. Just follow so you see the next one"
+> B) If you sell something online and want to see your product in a story like this DM me and I'll make you a free test reel
+>
+> ~T
+
+### Posts that feed the Article
+
+Post A, clip and receipt (same day as the Article, quoting it):
+
+> This reel did 312K views and 21K likes on Instagram with zero ad spend
+> It was 1 of 380 reels I made for a marathon running app in 7 weeks
+> I wrote up every step I use in the article below
+
+Post B, reply under the caesar article (only after the Article is live):
+
+> The start frame part is the one I'd underline. I make a first frame for every shot from the character sheets and that's what kept my characters the same across 380 reels for a marathon app (2.5M organic views)
+> Wrote up my full pipeline here [Article link]
+
+Post C, the market gap (replaces Draft 3):
+
+> Same story. Posted in 7 markets on the same day
+> 9 days later Germany had 130K views and Japan had 488
+> If I had only posted it in Japan I would have thought the story was dead
+> Full numbers and my pipeline in the article [link]
+
+### Research: top Articles and posts in the AI animation niche (9 Dec 2026)
+
+Read logged out in the browser pane from public post pages, plus web search. Counts as of 9 Dec. Nothing liked, followed or posted.
+
+| Who | What | Views | Likes | Bookmarks | Saves per like | Link |
+|---|---|---|---|---|---|---|
+| Finn @finnardley | Article: Top 1% 3D animations with Claude + Blender (50+ free prompts), 7 Dec | 1,709,703 | 1,613 | 5,943 | 3.7 | https://x.com/finnardley/status/2129835160669446371 |
+| caesar @caesarscales | Article: viral 2.5D stickman animations with Claude (free kit), 24 Nov | 1,084,282 | 1,880 | 5,571 | 3.0 | https://x.com/caesarscales/status/2125199782557991411 |
+| Avery @AveryRunsAI | Article: viral stickman videos for $0 (every style + workflow) | 555,239 | 495 | 1,709 | 3.5 | https://x.com/AveryRunsAI/status/2124444676937621723 |
+| F*ck Scales @fuckscales | Post: AI history channel 8M views from 12 shorts, skill gated behind RT + like + follow | 320,048 | 4,052 | 8,285 | 2.0 | https://x.com/fuckscales/status/2127430511857684982 |
+| Ole Lehmann @itsolelehmann | Article: viral animated videos with Claude Code for non technical people | 213,488 | 1,207 | 3,408 | 2.8 | https://x.com/itsolelehmann/article/2014740993208188959 |
+| Higgsfield @higgsfield_ai | Post: new AI animation pipeline (storyboards, sheets, Blender, Claude, Seedance) | 148,768 | 1,614 | 1,437 | 0.9 | https://x.com/higgsfield_ai/status/2103613236272885984 |
+| caesar @caesarscales | Post with clip pointing to the stickman Article and kit | 102,090 | 1,111 | 2,115 | 1.9 | https://x.com/caesarscales/status/2125632809008250970 |
+| trey @treyscalez | Post: Ricks Clips style animation with Opus, free prompt | 80,541 | 516 | 1,117 | 2.2 | https://x.com/treyscalez/status/2118357912624005300 |
+| caesar @caesarscales | Article: Zelva style story animations (the reference), 11h old | 73,586 | 156 | 437 | 2.8 | https://x.com/caesarscales/article/2130447106364276810 |
+| 0xMarioNawfal @RoundtableSpace | Post: free Claude skill for animated story shorts | 73,683 | 551 | 879 | 1.6 | https://x.com/RoundtableSpace/status/2117236532482396349 |
+| Vinay soni @AiwithVinay | Article: real life story animation (detailed guide) | 60,803 | 502 | 1,187 | 2.4 | https://x.com/AiwithVinay/status/2127680144357933353 |
+| Kemi @iksly2 | Post: hot faceless niche + Claude skill, comment to get it | 59,714 | 629 | 831 | 1.3 | https://x.com/iksly2/status/2117144049232572469 |
+| OBA @OBAxbt | Post: faceless channel 14.8M views in 2 months, workflow | 20,291 | 330 | 449 | 1.4 | https://x.com/OBAxbt/status/2111278327205916679 |
+| ViralOps @ViralOps_ | Post: skincare brand drama ads, how to make them with AI | 1,897 | 10 | 11 | 1.1 | https://x.com/ViralOps_/status/2108255353016406383 |
+
+What the top Articles all do:
+1. Title is "How to make [named viral style] with Claude" plus a free thing in brackets: "(Free Kit Inside)", "(50+ Free Prompts)". Every Article above 200K views has a free kit or prompt pack.
+2. Line one is one specific video and its number ("a cartoon short about an ancient jar got 32M views"), then the channel's numbers.
+3. A measured study with exact odd counts (33,000 frames, 96.6% of frames moving, 3.67 words per second). Both caesar Articles have one.
+4. "Everyone thinks these are cheap... but" and then the one mechanic that explains the views (the camera never stops).
+5. A numbered pipeline of 10 or 11 steps, each with a named tool, the cost said up front ("all tools except Claude are free").
+6. A rulebook in arrow lines that the kit makes Claude follow.
+7. "What this won't do", including "some videos will flop. mine have too".
+8. Kit link with no email, follow as the only ask, and "real videos made with this kit are in the quotes" so the quotes keep the Article alive.
+9. Finn adds three more: a cost of effort line ("$2000 in credits over 2 weeks"), "bookmark it now" near the top plus "a like RT or quote helps", and a list of 12 channels to study with their real numbers.
+
+What sinks: a brand angle with no kit (ViralOps drama ads, 1.9K views). Gating the kit behind RT + like + follow gets saves (8,285) but reads as bait.
+
+The gap Taimur owns: every top Article copies someone else's YouTube channel. None is by an animator with a real client and real results. His is the only "I made these for a brand and here are the numbers" Article in the niche.
+
+The tension: these Articles pull creators who want to make faceless channels. Taimur's buyers are founders. The Article grows reach and authority with creators. The DM line at the end ("DMs open if you want this for your product") is what turns it toward buyers, the way caesar ends with "my DMs are open if you want to work with me".
+
+### Upgrades to the Article draft (from this research)
+
+1. Title with Claude and the free thing: "How I Made 380 AI Animated Story Reels That Got 2.5M Organic Views (Free Kit Inside)". Needs the kit. Without one: "(Full Pipeline)".
+2. Open on one reel and its number, then the campaign numbers. Needs the 312K reel's length and a one line description of the story.
+3. The measured study is now required, not optional. Every top Article has one. Measure his own top reels from Drive (shot length, cuts, words per second, captions, camera moves) and compare the top 5 reels with the bottom 5. "What my 312K reel did that my 2K reels didn't" is a study nobody else can make.
+4. One mechanic that explains the results, in the "everyone thinks" slot. Comes from the study.
+5. Rulebook chapter in arrows. Comes from the other chat (question 8).
+6. A cost of effort line, only with real numbers (question 6).
+7. "Bookmark it now" near the top and "a like or RT helps" before the kit.
+8. Kit: Claude skill with his rulebook, script and hook bank from the 380 reels, character sheet template and prompt templates. No email, no RT gate. Taimur decides.
+9. End with both: the kit link, then "DMs open if you want this for your product".
+10. Same day: a clip post that points to the Article. Later: quote the Article with every reel people make with the kit.
+
+### More research: Articles and posts in the niche (10 Dec 2026)
+
+Read logged out in the browser pane, counts as of 10 Dec.
+
+| Who | Type | Title or first line | Views | Likes | Bookmarks | Link |
+|---|---|---|---|---|---|---|
+| Bruce | Post + video | "these vox-style animations are the f*cking bomb rn made this entirely with claude in 10 minutes ... grab the free skill here" | 1,540,222 | 17,950 | 28,527 | https://x.com/Bruceisrich/status/2129928851094388986 |
+| zero @twoclipping | Post + video | "opus 5.5 is f*cking cracked at motion design this entire video is code" | 1,203,245 | 12,893 | 21,338 | https://x.com/twoclipping/status/2103273003555402193 |
+| Tajudeen | Post | "$5k from stickman animations. people are cashing out. free claude kit to build your own" | 802,315 | 4,944 | 8,869 | https://x.com/Tajudeen/status/2129582414238273729 |
+| Theo | Article | "how to make viral videos with Claude Code for $0 (full guide)" (a roundup of free prompts with their bookmark counts) | 758,526 | 2,201 | 6,162 | https://x.com/theoardley/status/2116684286837330374 |
+| Finn | Post + video | "i just re created kurzgesagt's entire channel in 10 minutes with claude opus" | 269,205 | 3,127 | 5,363 | https://x.com/finnardley/status/2114305886420086817 |
+| Hamza Khalid | Article | "How to create motion graphics with Claude Opus 5.5 (Full Course)" | 267,793 | 2,264 | 1,049 | https://x.com/humzaakhalid/status/2105203643758895454 |
+| Elliot Padfield | Post | "if you're using claude to edit videos, give it 17M+ films and 14M audio..." | 248,753 | 3,580 | 8,248 | https://x.com/ElliotPadfield/status/2113393903923581149 |
+| styx | Post + video | "i rebuilt these 3d stickman animations COMPLETELY in CLAUDE ... (FREE KIT IN COMMENT SECTION)" | 231,900 | 2,064 | 3,447 | https://x.com/styxscales/status/2128938836273332468 |
+| César Álvarez | Article | "How to Create AI UGC Ads That Actually Sell Your App" | 186,984 | 209 | 696 | https://x.com/cesaralvarezll/status/2067570829399818626 |
+| Tobi | Article | "Claude Can now Run your Product's AI Series to Get M's of Views" | 88,686 | 237 | 706 | https://x.com/tobiadonadon_/status/2118089474433290752 |
+| caesar | Post | "this guy made $30k+ in one month using these 2.5d stickman style animations ... free claude skill + kit" | 80,461 | 763 | 1,680 | https://x.com/caesarscales/status/2130001292474917009 |
+| Alessandro | Article | "The Full Guide To One Prompt Pixar Ads" (opens: "brands pay $250 for a 40+ second animated ad"; sells his own agent) | 53,279 | 403 | 989 | https://x.com/AlessandroLavis/status/2116895808226304390 |
+| caesar | Post + video | "Dont sleep on these Zelva studios style animations ... kit ... FOR FREE ... bookmark the article below" | 46,800 | 476 | 1,028 | https://x.com/caesarscales/status/2130450636017938684 |
+| gus | Article | "AI UGC ads, the easy way (full guide)" | 41,657 | 145 | 45 | https://x.com/igus_ai/status/2127858583283089591 |
+| Mike Futia | Post | "RIP Arcads I built a Claude skill that vibe-codes UGC ads..." (comment to get it: 431 replies) | 34,997 | 588 | 597 | https://x.com/mikefutia/status/2049179980605857845 |
+| Lad | Post | "opus 5.5 is CRACKED for ai drama ads ..." (comment to get it: 248 replies) | 17,968 | 161 | 227 | https://x.com/ladprofit/status/2102787445750423959 |
+| Ori Silver | Article | "How To Save On Credits When Making AI Ads (based on 15,557 generations)" | 8,633 | 28 | 71 | https://x.com/OriSilver/status/2109300864477282331 |
+
+What this adds:
+1. The biggest numbers in the niche are short posts with the video and a free skill link, not Articles: Bruce 1.54M, zero 1.2M, Tajudeen 802K. Pattern: the output video + "made this entirely with claude in 10 minutes" + "grab the free skill". So the Article launch post (Post A) matters as much as the Article.
+2. The style name leads: "vox-style", "stickman", "kurzgesagt's entire channel", "Zelva". A named style the reader has seen beats a generic "AI animation".
+3. Money and time hooks: "$5k", "$30k+ in one month", "in 10 minutes", "for $0". Taimur has no income claim to make, but he has a true cost: about $7 of video per reel on Seedance 2.5 Flash.
+4. Ad angle Articles (UGC ads, Pixar ads) reach less (53K to 187K) and get far fewer saves. Creators save "make this style" kits; brand owners don't save guides.
+5. Comment-to-get gates inflate replies (431, 248) but not saves or views.
+6. Covers: Theo's 759K Article cover is a wall of viral video thumbnails with their view counts and two words in giant type ("free sauce"). Taimur's dashboard grid is the same idea. Alessandro's Pixar ads cover is clean and light (4 Pixar style faces, "one prompt pixar ads", a "free guide" pill) and did 53K.
+
+### Length and value breakdown of the top Articles (10 Dec 2026)
+
+Read in full in the browser pane (logged out). Read time is what X shows under the title. Word counts include copy-paste blocks and embedded posts.
+
+| Article | Views | Read time | Words | Shape | Where the length comes from |
+|---|---|---|---|---|---|
+| Finn, 3D with Claude + Blender https://x.com/finnardley/article/2129835160669446371 | 1.71M | 4 min | ~1,000 | why the old way fails, 7 minute setup, what the 50 templates cover, 12 channels to study, the kit | lists you can use: templates, channels with their numbers |
+| caesar, 2.5D stickman https://x.com/caesarscales/article/2125199782557991411 | 1.08M | 5 min | ~1,300 | proof video, study numbers, 11 step pipeline, rulebook, won't do, kit | one line per step, arrows |
+| Theo, viral videos with Claude Code for $0 https://x.com/theoardley/article/2116684286837330374 | 758K | long roundup | ~2,300 | 10 free tools; each one = proof number, what it makes, 2 line "to start", link | ten standalone items, each usable alone |
+| Avery, stickman videos for $0 https://x.com/AveryRunsAI/article/2124444676937621723 | 560K | 8 min | ~3,100 | what it is (analogy), two engines table, install, toolkit table, 14 styles table, copy-paste first video prompts | tables and prompts; "Bookmark this. You'll want it open while you make your first video" |
+| Hamza Khalid, motion graphics full course https://x.com/humzaakhalid/article/2105203643758895454 | 364K | 4 min | ~1,100 | one rule ("the prompt is 10% of the result, and the setup is the other 90%"), folder setup clicks, 8 repos, install commands, the exact prompt, render and fix | commands and links |
+| Ole Lehmann, animated videos with Claude Code https://x.com/itsolelehmann/article/2014740993208188959 | 213K | 3 min | ~700 | 3 steps with commands, exact prompts in quotes, what works, where it falls apart | short; every line an action |
+| César Álvarez, AI UGC ads that sell https://x.com/cesaralvarezll/article/2067570829399818626 | 186K | 3 min | ~870 | 2 formats, MCP setup, prompts, who it's for | prompts |
+| Tobi, AI series for your product https://x.com/tobiadonadon_/article/2118089474433290752 | 88K | 2 min | ~580 | product v2 launch, 6 examples, how to use, why it matters | short |
+| caesar, Zelva style https://x.com/caesarscales/article/2130447106364276810 | 73K in 11 h | 7 min | ~1,600 | same as stickman plus the 3 failed camera tries | the failure chapter |
+| Vinay, real life story animation https://x.com/AiwithVinay/article/2127680144357933353 | 61K | 4 min | ~4,100 incl. prompt | ideas, tools, price table, one giant master prompt | the copy-paste prompt |
+
+What the length tells us:
+1. Length doesn't decide views. The two biggest are 4 and 5 minutes, but an 8 minute manual did 560K.
+2. The long winners are long because of things the reader uses: tables, commands, copy-paste prompts, links. Prose explaining why is one or two lines, then straight to the step.
+3. Value per sentence: in the winners nearly every paragraph hands over something usable (a command, a prompt, a link, a number, a step). Paragraphs that only tell the author's story are rare and short.
+4. Every top Article except Tobi's has at least one block you can copy and run. Ours had none.
+
+Our Article against this (1,930 words, about 8 minutes): high value in the opening, chapter I, the rulebook and the costs (no other Article in the niche shows real costs). Lower value per word in chapter III (proof, not usable), chapter VI (stories) and chapter II (untested ideas). Biggest gap: no copy-paste block. The record has the real Seedance prompt behind the 340K reel's hook clip (CMR answers Q6c, "AU A").

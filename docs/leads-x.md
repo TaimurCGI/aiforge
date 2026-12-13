@@ -2,6 +2,35 @@
 
 Searched daily. Work newest first; anything older than about a week is "later" (Taimur, 2026-10-17). Nothing is sent by Claude: drafts only. Outreach rule: lead with a reel and its numbers, then taimur.framer.website.
 
+## 13 Dec: @janxbauer (German health ecom brand)
+
+**Jan, video editor for AI animation ads, 13 Dec**: German health ecom brand. Pixar style, claymation, singing ads. Their own agentic editing workflow: the AI does the first cut, the editor judges and improves it. ~3 ad concepts a day with 3 to 5 hooks each. Paid per minute of finished video, AI credits on your own account included in the rate. German is essential (they sell to German customers only). "DM me your best work".
+Post: https://x.com/janxbauer/status/2132137214893084808
+
+Reply (German stepdad reel attached):
+
+made this german reel with claude + seedance 2.5 and it did 170K organic in germany
+
+the lines were done in german from scratch cuz translated ones sounded off. claude does the first cut and then I go through it and fix whatever it gets wrong
+
+sending you a DM
+
+DM (website link only, Taimur 14 Dec: send the site, not single reel links):
+
+Hey Jan, saw your post. Pixar style story reels and ads are what I make every day
+
+The last campaign I worked on was for a marathon running app. 384 reels in 7 weeks across 10 countries with 2.5M organic views. The German ones were made in German from the start and the stepdad one did 170K in Germany
+
+For paid I made 8 ads for NY Mobile on Meta. The holiday one got 32 leads at $5.69 each in a week and the Black Friday one held people for 20 seconds on average
+
+In the health niche I did a pain relief cream short in Zack D. Films style (18K organic)
+
+I already work this way. Claude does the first cut and checks every line and then I go through each video and fix what's off
+
+All of it is here taimur.framer.website
+
+Status: drafted 14 Dec, Taimur sends.
+
 ## 11 Dec: Elavate (job page)
 
 **Elavate (UK collagen brand), D2C Video Editor, 11 Dec**: 2 to 3 Meta ads a day from strategist briefs. VSLs, AI voiceover ads and clay and Pixar style animation ads. Remote, part time or full time. Wants DR ads that spent. Good fit for the animation and micro drama side.

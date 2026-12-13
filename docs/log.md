@@ -2,6 +2,33 @@
 
 Newest entry on top. Every session (cloud or either PC) adds an entry when it finishes a task: date, where it ran, what was done, what's next. A new session reads the top entries before starting.
 
+## 2026-12-11 to 2026-12-14 · this PC (Drive chat, G:\My Drive\AI Forge)
+
+Done:
+- X Article "How To Make Pixar Style Story Reels With Claude + Higgsfield (Free Kit Inside)" finished and published by Taimur on 12 Dec: https://x.com/taimurcgi/status/2131867712511246469. Saved copy: G:\My Drive\AI Forge\X Article\Article text - final draft.md (his X version is the source of truth). Media in the same folder; videos 1 and 2c had the Cheer My Run end card cut (originals backed up in the session scratchpad).
+- Free kit (kit/, untracked): the 7 skills merged into one story-reels skill with stage files; templates moved inside the skill so they install with it; README has "open the kit folder in Claude Code and say install the story-reels skill". Both zips rebuilt (47,217 bytes). Deployed to production with `wrangler pages deploy public --project-name story-reels-kit --branch main` (without --branch main it goes to a preview). Live download and page checked. Nobody has run the skill end to end in a fresh project yet.
+- Promo research: top Article promo posts and posting rhythm saved to .claude/skills/x-article/references/top-articles.md (Drive). Plan, day 1 numbers and Posts 2 to 4 in G:\My Drive\AI Forge\X Article\Promo plan.md.
+- Leads: Elavate form answers (11 Dec); Jan @janxbauer reply and DM drafted (docs/leads-x.md, 13 Dec).
+
+Decisions (Taimur):
+- The Article may name Cheer My Run; X posts, the kit and people stay unnamed. NY Mobile can be named in private DMs.
+- Never put his personal rules ("No alcohol.") in public prompts.
+- Swearing in X posts is OK but never the f word, and only where it adds punch.
+- OK to copy the structure and wording of top niche posts closely, with his own true numbers.
+- In lead DMs link only taimur.framer.website.
+- Publish Articles with no caption (Finn, caesar, Theo do the same); promote with quote posts that have a reel attached.
+
+Half finished:
+- Day 1 promo post got 36 views. Account has 21 followers and no verified badge. Plan: about 10 replies a day under fresh niche posts, 1 post a day (Posts 2 to 4 ready), repost 1 or 2 niche posts a day.
+- Git: docs changes and kit/ are not committed yet.
+
+Waiting on Taimur:
+- Whether to get X Premium (his call).
+- Sending the Jan reply and DM.
+- Uploading story-reels.zip to the Claude app once to confirm it installs.
+
+Sentence for the next chat: "Read docs/log.md and G:\My Drive\AI Forge\X Article\Promo plan.md, then find today's fresh niche posts for my replies and tell me which promo post goes out next."
+
 ## 2026-10-16 · this PC (C:\Users\User\Desktop\Taimur\AI Animation)
 
 Done:
