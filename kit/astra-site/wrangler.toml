@@ -1,0 +1,8 @@
+name = "astrakit"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "story-kit"
+database_id = "d4d87925-3a49-4c42-9a75-0abf7c594083"

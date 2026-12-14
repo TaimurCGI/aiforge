@@ -2,6 +2,24 @@
 
 Newest entry on top. Every session (cloud or either PC) adds an entry when it finishes a task: date, where it ran, what was done, what's next. A new session reads the top entries before starting.
 
+## 2026-12-14 (later) · this PC (Drive chat, G:\My Drive\AI Forge)
+
+Done:
+- GPT-6.3 Astra showcase: Taimur one-shotted 8 animation styles in Codex (about 22 min for the batch, about 1% of his weekly Pro limit, no image or video generator). Videos and a 26 s montage with a "8 styles in 22 minutes" grid opener in G:\My Drive\AI Forge\X Posts\Astra 8 styles\.
+- Free pack live at https://astrakit.pages.dev (source kit/astra-styles, site kit/astra-site). "Doublespeed" and the "flowglad" product name removed; PDF left out. X visitors paste a post link; ?from=ig|li|fb|rd|th|tt|yt links skip that step and show "Follow @taimurcgi" + "Like the post on X" (the Astra post https://x.com/taimurcgi/status/2132237355641934112) with a small "No X? Download anyway". Unlocks counted per post or platform in the story-kit D1 table. An email page was built and then removed at Taimur's request (no emails were ever stored; table dropped).
+- Posted by Taimur: Astra montage on X, Instagram (@timmyclaude, now "Taimur | Animated Stories"), LinkedIn, Facebook, Threads, YouTube Shorts; Reddit native posts in r/TopologyAI (3D) and r/ChatGPT (comic). A Reddit comment spotted mirrored hands in the comic video; hands check added to the pack's comic style and SKILL.md QA.
+- Plans: G:\My Drive\AI Forge\X Posts\Astra 8 styles\Reddit plan.md, X Article\Promo plan.md.
+
+Decisions (Taimur):
+- Replies under other people's posts respond to the post; no own clips or numbers by default. No more reply batches under Astra hype threads.
+- Reddit: native posts, no links; give the pack only when someone asks.
+- Main goal is X follows and likes.
+
+Next:
+- Pull downloads per platform from D1 (`SELECT post_id, SUM(n) FROM unlocks GROUP BY post_id`).
+- Taimur films a raw phone recording of Codex running the styles for r/OpenAI.
+- X: one post a day (3D single next), Pixar kit Posts 2 to 4 in between.
+
 ## 2026-12-11 to 2026-12-14 · this PC (Drive chat, G:\My Drive\AI Forge)
 
 Done:

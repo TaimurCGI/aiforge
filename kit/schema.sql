@@ -8,3 +8,4 @@ CREATE TABLE IF NOT EXISTS unlocks (
 
 -- Which post sent the most unlocks:
 -- SELECT post_id, SUM(n) AS unlocks FROM unlocks GROUP BY post_id ORDER BY unlocks DESC;
+
