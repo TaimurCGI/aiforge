@@ -5,6 +5,8 @@ description: Make short Pixar style story reels (9:16, about 60 to 75 s) for a b
 
 # Story reels
 
+Made by Taimur Ali ([@taimurcgi](https://x.com/taimurcgi)).
+
 Short story-based animated reels where the viewer learns a secret before the person it's for, and the product is how the big moment happens. Most new reels are remakes of proven winners.
 
 ## How to use this skill

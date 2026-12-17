@@ -1,5 +1,7 @@
 # Story organic kit (reels and TikTok)
 
+Made by Taimur Ali ([@taimurcgi](https://x.com/taimurcgi)). New free kits drop on X first.
+
 A process and one Claude skill for making short story-based animated videos (stylized 3D, 9:16, about 60-75 s) for a brand's own organic accounts on Instagram Reels and TikTok, in several languages. Each video tells one big, instantly understood life moment, with the product set up softly inside the story. New videos are mostly remakes of proven winners.
 
 A person approves the story, the script and the storyboard before any video is generated, and watches every video before it goes out. The AI never posts or schedules.
